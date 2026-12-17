@@ -5,6 +5,7 @@
   "title": "MultiSport Map Scraper",
   "version": "0.0",
   "buildTag": "latest",
+  "output": "./output_schema.json",
   "dockerfile": "../Dockerfile",
   "readme": "../README.md",
   "storages": {
